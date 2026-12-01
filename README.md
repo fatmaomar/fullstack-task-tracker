@@ -14,3 +14,7 @@ task tracker is an app to track your tasks according to a timeline that suits yo
 - database for tasks information manipulation
 - API to provide communication between frontend and backend
 - server responsibilities for: requests handling from frontend, data validation, user authentication, error handling, security, logging
+
+### Technologies to be used:
+- VS code
+- Blazer
